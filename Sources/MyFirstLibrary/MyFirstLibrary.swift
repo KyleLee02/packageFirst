@@ -3,14 +3,14 @@
 
 import Foundation
 
-struct Person {
-    let name: String
-    let age: Int
+public struct Person {
+    public let name: String
+    public let age: Int
     
 }
 
-extension Date {
-    var year: Int {
+public extension Date {
+    public var year: Int {
         return Calendar.current.component(.year, from: Date())
     }
 }
